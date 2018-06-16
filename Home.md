@@ -20,6 +20,7 @@ Welcome to the Spring-MVC-Login wiki!
 
 > * Google reCAPTCHA를 이용한 쳇봇 감지
 
+* [reCAPTCHA](https://github.com/JoGyuHyeion/Spring-MVC-Login/wiki/3.-Google-reCAPTCHA-Sign-In)
 
 
 
